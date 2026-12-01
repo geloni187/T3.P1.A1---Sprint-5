@@ -1,0 +1,62 @@
+
+> api@1.0.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: JavaScript do servidor e navegador possui sintaxe válida
+ok 1 - JavaScript do servidor e navegador possui sintaxe válida
+  ---
+  duration_ms: 7.717805
+  type: 'test'
+  ...
+# Subtest: Health Check registrado antes das rotas protegidas e sem JWT
+ok 2 - Health Check registrado antes das rotas protegidas e sem JWT
+  ---
+  duration_ms: 5.285849
+  type: 'test'
+  ...
+# Subtest: Interface tem um único indicador, chat oculto e botão de limpar
+ok 3 - Interface tem um único indicador, chat oculto e botão de limpar
+  ---
+  duration_ms: 8.187427
+  type: 'test'
+  ...
+# Subtest: Variáveis lidas pelo código estão documentadas no exemplo
+ok 4 - Variáveis lidas pelo código estão documentadas no exemplo
+  ---
+  duration_ms: 4.524461
+  type: 'test'
+  ...
+# Subtest: 200 somente após ping MongoDB bem-sucedido (simulado)
+ok 5 - 200 somente após ping MongoDB bem-sucedido (simulado)
+  ---
+  duration_ms: 2.61115
+  type: 'test'
+  ...
+# Subtest: 503 com MongoDB desconectado
+ok 6 - 503 com MongoDB desconectado
+  ---
+  duration_ms: 0.384133
+  type: 'test'
+  ...
+# Subtest: 503 se o ping falhar, sem revelar detalhes internos
+ok 7 - 503 se o ping falhar, sem revelar detalhes internos
+  ---
+  duration_ms: 0.373501
+  type: 'test'
+  ...
+# Subtest: 503 se o ping demorar além do limite
+ok 8 - 503 se o ping demorar além do limite
+  ---
+  duration_ms: 11.277736
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 367.431325

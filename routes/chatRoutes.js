@@ -1,0 +1,12 @@
+const express = require('express');
+const router = express.Router();
+const chatController = require('../controllers/chatController');
+const autenticarToken = require('../middlewares/authMiddleware');
+const upload = require('../middlewares/uploadMiddleware');
+router.use(autenticarToken);
+router.post('/', chatController.conversarChat);
+router.delete('/limpar', chatController.limparHistorico);
+router.get('/ranking', chatController.obterRanking);
+router.get('/historico', chatController.obterHistorico);
+router.post('/vision', upload.single('imagem'), chatController.conversarComVisao);
+module.exports = router;
